@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard Email Threat Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Header -->
+<div class="header">
+
+    <div>
+        <h1>PhishGuard Email Threat Analyzer</h1>
+
+        <p class="subtitle">
+            Security Awareness & Phishing Detection Training Platform
+        </p>
+    </div>
+
+    <div class="status">
+        ● ANALYSIS READY
+    </div>
+
+</div>
+
+<!-- Banner -->
+<div class="banner">
+    Email Security Threat Detection Engine Active
+</div>
+
+<!-- Dashboard -->
+<div class="dashboard">
+
+    <div class="card">
+        <h3>Threat Score</h3>
+        <p id="score">0%</p>
+    </div>
+
+    <div class="card">
+        <h3>Risk Level</h3>
+        <p id="riskLevel">SAFE</p>
+    </div>
+
+    <div class="card">
+        <h3>Indicators Found</h3>
+        <p id="indicatorCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Sender Reputation</h3>
+        <p id="reputation">UNKNOWN</p>
+    </div>
+
+    <div class="card">
+        <h3>URLs Found</h3>
+        <p id="urlCount">0</p>
+    </div>
+
+</div>
+
+<!-- Email Content -->
+<h2 class="section-title">
+    Email Content Analysis
+</h2>
+
+<textarea
+    id="emailContent"
+    placeholder="Paste suspicious email content here..."
+></textarea>
+
+<!-- File Upload -->
+<h2 class="section-title">
+    Upload Email File
+</h2>
+
+<input
+    type="file"
+    id="fileInput"
+    accept=".txt"
+>
+
+<br><br>
+
+<!-- Actions -->
+<button id="analyzeBtn">
+    Analyze Email
+</button>
+
+<button id="clearBtn">
+    Clear
+</button>
+
+<!-- Detection Results -->
+<h2 class="section-title">
+    Detection Results
+</h2>
+
+<div id="results">
+    No analysis performed.
+</div>
+
+<!-- Extracted Indicators -->
+<h2 class="section-title">
+    Extracted Indicators
+</h2>
+
+<div id="extractedData">
+    No indicators extracted.
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
